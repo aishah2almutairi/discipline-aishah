@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7e9eb">
+  <title>أثرٌ لا يغيب | الانضباط المدرسي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-mark">✦</span><span>أثرٌ لا يغيب</span></a>
+    <nav aria-label="القائمة الرئيسية">
+      <a href="#about">عن المبادرة</a>
+      <a href="#participate">شاركينا</a>
+      <a href="#wall">حائط الأثر</a>
+    </nav>
+    <a class="header-cta" href="#participate">اتركي أثرك</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <span class="decoration decoration-one">✧</span>
+      <span class="decoration decoration-two">✦</span>
+      <p class="eyebrow">مبادرة لتعزيز الانضباط المدرسي</p>
+      <h1>أثرٌ لا يغيب</h1>
+      <p class="tagline">انضباطي مسؤوليتي، والتزامي سرّ تميّزي</p>
+      <p class="hero-copy">كل عادة جميلة نلتزم بها اليوم، تصنع أثرًا نفتخر به غدًا.</p>
+      <a class="button" href="#participate">شاركي بعادتك الجميلة ←</a>
+      <p class="hero-note">بالالتزام نرتقي، وبالأثر نتميّز</p>
+    </section>
+
+    <section class="quote" id="about">
+      <span class="quote-mark">“</span>
+      <p>الانضباط ليس قيودًا نلتزم بها، بل اختيارات صغيرة تصنع نجاحًا كبيرًا.</p>
+      <span class="gold-line"></span>
+    </section>
+
+    <section class="participation section-tint" id="participate">
+      <div class="section-heading">
+        <p class="eyebrow">خطوة صغيرة تصنع فرقًا</p>
+        <h2>اتركي أثرًا لا يغيب</h2>
+        <p>اكتبي اسمك وعادة واحدة ستلتزمين بها لتكوني أكثر انضباطًا.</p>
+      </div>
+
+      <form id="participationForm" class="form-card">
+        <label for="studentName">اسم الطالبة</label>
+        <input id="studentName" name="name" type="text" maxlength="20" required placeholder="اكتبي اسمك هنا">
+
+        <label for="studentMessage">ما العادة التي ستلتزمين بها لتكونين أكثر انضباطًا؟</label>
+        <textarea id="studentMessage" name="message" minlength="5" maxlength="180" rows="4" required placeholder="أتعهد بأن..."></textarea>
+
+        <div class="form-row">
+          <small>من 5 إلى 180 حرفًا</small>
+          <button class="button" id="publishButton" type="submit">✦ أنشر مشاركتي</button>
+        </div>
+        <p id="formStatus" class="status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="wall" id="wall">
+      <div class="section-heading">
+        <p class="eyebrow">معًا نصنع الفرق</p>
+        <h2>حائط الأثر الجميل</h2>
+        <p>هنا تظهر تعهداتكن لتكون مصدر إلهام للجميع.</p>
+      </div>
+      <div id="postsGrid" class="posts-grid">
+        <p class="empty">جارٍ تحميل المشاركات...</p>
+      </div>
+    </section>
+
+    <section class="admin-section" id="admin">
+      <details class="admin-box">
+        <summary>لوحة المعلمة</summary>
+        <div class="admin-content">
+          <p>تسجيل دخول المعلمة لإدارة المشاركات وحذف المشاركات غير المناسبة.</p>
+          <form id="loginForm">
+            <label for="adminEmail">البريد الإلكتروني</label>
+            <input id="adminEmail" type="email" autocomplete="username" required placeholder="البريد الإلكتروني للمعلمة">
+
+            <label for="adminPassword">كلمة المرور</label>
+            <input id="adminPassword" type="password" autocomplete="current-password" required placeholder="كلمة المرور">
+
+            <div class="admin-actions">
+              <button class="button" id="loginButton" type="submit">تسجيل الدخول</button>
+              <button class="button secondary hidden" id="logoutButton" type="button">تسجيل الخروج</button>
+            </div>
+          </form>
+          <p id="adminStatus" class="status" role="status" aria-live="polite">لم يتم تسجيل الدخول.</p>
+        </div>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-star">✦</div>
+    <strong>أثرٌ لا يغيب</strong>
+    <span>إعداد: أ. عايشه المطيري</span>
+    <small>انضباطي مسؤوليتي، والتزامي سرّ تميّزي</small>
+  </footer>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
